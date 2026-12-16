@@ -1,0 +1,57 @@
+Frame24 9.6  /  FlashSync for Windows
+=====================================
+
+Install the 9.6 update over 9.5 on Android 10+. Extract the entire Windows ZIP.
+Requires Python 3 with Tkinter on Windows. No pip packages are needed.
+Set laptop brightness manually. Disable automatic dimming and Night light for more consistent color.
+Use the primary display, plugged into power. Start with the laptop close to the subject.
+
+Wi-Fi
+Open Start.cmd. Allow Python on private networks only if Windows asks.
+Use the same trusted Wi-Fi on both devices. The six-digit PIN changes every launch.
+If several addresses appear, choose the IPv4 matching the phone's network.
+If necessary run ipconfig and look under Wi-Fi. Guest networks may isolate devices.
+The receiver listens on TCP 48241. PIN and colors travel in plain text. No photos or audio
+are transferred. Close the receiver when done. Never forward this port to the internet.
+
+USB
+With Android platform-tools (adb) on PATH or in this folder, enable USB debugging,
+connect a data cable, authorize your own laptop and open USB.cmd instead of Start.cmd.
+Use 127.0.0.1 and the displayed PIN. If adb isn't on PATH, run
+adb reverse tcp:48241 tcp:48241
+from your platform-tools directory, then open Start.cmd. USB uses the same receiver,
+which still listens on the LAN. You can turn off Wi-Fi for a USB-only session.
+Disable debugging when finished if no longer needed.
+
+Preview controls in Photo and Video
+Tap FS under the top-left controls. Enter the IP and PIN. Use USB for the
+ADB shortcut. Tap the address row to edit connection details later.
+Select a preset or choose Custom RGB for a six-digit hex color. Set intensity.
+Test briefly lights the laptop and keeps the panel open. Testing stops live light.
+Tap Flash for shutter sync in Photo or Continuous to light the preview in either mode.
+Tap LIVE to edit settings, then Continuous to apply the new light.
+The adjacent power button toggles continuous light after pairing. Turning it
+off restores the earlier Photo flash setting. Choose Off in the panel to stop both.
+Closing the panel without selecting an action discards unsaved changes.
+The address, color, intensity and delay are saved locally. The session PIN
+is kept only in memory. Enter a fresh PIN after restarting the Windows receiver.
+
+Photo
+With Flash active, tap the shutter and wait until the laptop turns black.
+Space restores the receiver window between shots. Esc quits the receiver.
+If pairing fails before capture, the shot is cancelled. Try 650 or 1000 ms if
+auto exposure needs more time. Try 100 or 250 ms for faster response. The delay
+starts after the laptop signals that it has drawn the light. It is not a measurement
+of when the panel emits light. The receiver blanks after about 4 seconds without
+a heartbeat. This is a soft light for nearby subjects, not a high-speed flash.
+
+Continuous light
+The light stays on across shots or clips. Leaving the camera screen stops it.
+Re-enable Flash when you reopen Photo. Intensity adjusts RGB levels, not physical
+screen brightness. Color appearance varies with laptop display settings.
+
+Validation
+APK built and signature verified. Java client and Python receiver communicated
+on loopback with simulated UI callbacks. Run python test_receiver.py for protocol
+tests. Physical Android capture, Windows display rendering, USB and Wi-Fi timing
+remain untested. Avoid flashing the screen around anyone sensitive to bright light.
