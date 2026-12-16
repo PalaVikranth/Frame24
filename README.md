@@ -1,8 +1,29 @@
+<div align="center">
+
 # Frame24
 
-Frame24 is an Android camera that can use a laptop display as a nearby light. Tap the shutter and FlashSync waits for the Windows receiver to display your chosen color before taking the photo. Continuous mode keeps the light on across shots or video clips.
+**Turn your laptop screen into a light for your Android camera.**
 
-**[Download Frame24 9.6 and the Windows receiver](https://github.com/PalaVikranth/Frame24/releases/tag/v9.6)**
+[![Release 9.6](https://img.shields.io/badge/Frame24-v9.6-FFD60A?style=flat-square)](https://github.com/PalaVikranth/Frame24/releases/tag/v9.6)
+![Android 10 and later](https://img.shields.io/badge/Android-10%2B-3DDC84?style=flat-square&logo=android)
+![Camera2](https://img.shields.io/badge/Camera2-Manual_controls-64748B?style=flat-square)
+![FlashSync](https://img.shields.io/badge/FlashSync-Wi--Fi_%2B_USB-2563EB?style=flat-square)
+
+**[Download Android APK](https://github.com/PalaVikranth/Frame24/releases/download/v9.6/Frame24-9.6.apk)** &nbsp; · &nbsp; **[Download Windows receiver](https://github.com/PalaVikranth/Frame24/releases/download/v9.6/FlashSync-Windows.zip)** &nbsp; · &nbsp; [Release notes](https://github.com/PalaVikranth/Frame24/releases/tag/v9.6)
+
+</div>
+
+Frame24 combines manual camera controls, cinematic video and synchronized screen lighting. Use the camera on its own, or pair it with a Windows laptop for portraits, product shots and video.
+
+## FlashSync
+
+| On the preview | What happens |
+| --- | --- |
+| **FS → Flash** | Tap the shutter in Photo. Frame24 waits for the laptop to display your chosen color, takes the shot and returns the screen to black. |
+| **FS → Continuous** | Keep the same light across photos and clips. Tap the power button beside FS to switch it on or off. |
+| **FS → Test** | Check the connection and preview a color without taking a picture. |
+
+Choose daylight, soft white, vintage, warm, cool, split colors or a custom RGB value. Adjust intensity from 1% to 100%. For a first portrait, try **Soft white** with a **400 ms** shutter delay and position the laptop close to one side of the face.
 
 ## Quick start
 
