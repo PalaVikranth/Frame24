@@ -15,6 +15,14 @@
 
 Frame24 combines manual camera controls, cinematic video and synchronized screen lighting. Use the camera on its own, or pair it with a Windows laptop for portraits, product shots and video.
 
+## Screenshots
+
+| Photo | Video | Pro Video | FlashSync |
+|:---:|:---:|:---:|:---:|
+| [![Photo mode with 13 MP selected and zoom controls](photo.jpg)](photo.jpg) | [![Video mode at 1080p and 30 fps with zoom dial](video.jpg)](video.jpg) | [![Pro Video with ISO, shutter speed, focus and grid lines](pro-video.jpg)](pro-video.jpg) | [![FlashSync with teal and orange split lighting, intensity and shutter delay](flashsync.png)](flashsync.png) |
+
+Select a screenshot to view it at full size.
+
 ## FlashSync
 
 | On the preview | What happens |
